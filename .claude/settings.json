@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pwd)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(rg --files *)",
+      "Bash(rg *)",
+      "Bash(cat *)",
+      "Bash(sed *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(go test ./...)",
+      "Bash(go test ./... *)",
+      "Bash(go vet ./...)",
+      "Bash(go vet ./... *)",
+      "Bash(go build ./...)",
+      "Bash(go build ./... *)",
+      "Bash(make *)"
+    ],
+    "deny": [
+      "Bash(git reset --hard *)",
+      "Bash(git checkout -- *)",
+      "Bash(git clean -fd *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}
